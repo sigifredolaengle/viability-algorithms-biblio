@@ -65,3 +65,43 @@
 @article{BONNEUIL20061444, year = {2006}, keywords = {Set-valued analysis,Simulated annealing,Viability theory}, title = {{Computing the viability kernel in large state dimension}}, author = {Bonneuil, Noël}, journal = {Journal of Mathematical Analysis and Applications}, issn = {0022-247X}, doi = {10.1016/j.jmaa.2005.11.076}, url = {https://www.sciencedirect.com/science/article/pii/S0022247X05012916}, abstract = {{T-viable states in a closed set K under a certain set-valued dynamic are states from which there exists at least one solution remaining in K until a given time horizon T. Minimizing the cost to constraints lets us determine whether a given state is T-viable or not, and this is implementable in large dimension for the state-space. Minimizing on the initial condition itself lets find viable states. Quincampoix's semi-permeability property helps find other states located close to the viability boundary, which is then gradually delineated. The algorithm is particularly suited to the identification of specific trajectories, such as the heavy viable solution, or to the computation of viability kernels associated with delayed dynamics. The volume of the viability kernel and its confidence interval can be estimated by randomly drawing states and checking their viability status. Examples are given.}}, pages = {1444--1454}, number = {2}, volume = {323}, language = {English}, local-url = {file://localhost/Users/sigifredo/Documents/Papers%20Library/Bonneuil-Computing%20the%20viability%20kernel%20in%20large%20state%20dimension-2006-Journal%20of%20Mathematical%20Analysis%20and%20Applications.pdf} } 
 
 @article{ WOS:000239268400003, year = {2006}, keywords = {viability kernel; capture basin; Ultra-Bee scheme; optimal control}, title = {{An anti-diffusive scheme for viability problems}}, author = {Bokanowski, O. and Martin, S. and Munos, R. and Zidani, H.}, journal = {APPLIED NUMERICAL MATHEMATICS}, issn = {0168-9274}, doi = {10.1016/j.apnum.2006.03.004}, abstract = {{This paper is concerned with the numerical approximation of viability kernels. The method described here provides an alternative approach to the usual viability algorithm. We first consider a characterization of the viability kernel as the value function of a related optimal control problem, and then use a specially relevant numerical scheme for its approximation. Since this value function is discontinuous, usual discretization schemes (such as finite differences) would provide a poor approximation quality because of numerical diffusion. Hence, we investigate the Ultra-Bee scheme, particularly interesting here for its anti-diffusive property in the transport of discontinuous functions. Although currently there is no available convergence proof for this scheme, we observed that numerically, the experiments done on several benchmark problems for computing viability kernels and capture basins are very encouraging compared to the viability algorithm, which fully illustrates the relevance of this scheme for numerical approximation of viability problems. (c) 2006 IMACS. Published by Elsevier B.V. All rights reserved.}}, pages = {1147--1162}, number = {9}, volume = {56}, language = {English}, note = {Workshop on Numerical Methods for Viscosity Solutions and Applications, Univ Roma La Sapienza, Dipartimento Matemat, Rome, ITALY, SEP 06-08, 2004}, local-url = {file://localhost/Users/sigifredo/Downloads/bokanowski.pdf} }
+
+## References added in the 2026 dimension and accuracy review
+
+```bibtex
+@misc{kaynama2014sampleddata,
+  author = {Kaynama, Shahab and Gillula, Jeremy H. and Tomlin, Claire J.},
+  title = {A Sampling-Based Approach to Scalable Constraint Satisfaction in Linear Sampled-Data Systems---Part I: Computation},
+  year = {2014},
+  eprint = {1405.2363},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/1405.2363}
+}
+
+@article{korda2014mci,
+  author = {Korda, Milan and Henrion, Didier and Jones, Colin N.},
+  title = {Convex Computation of the Maximum Controlled Invariant Set for Polynomial Control Systems},
+  journal = {SIAM Journal on Control and Optimization},
+  year = {2014},
+  doi = {10.1137/130914565}
+}
+
+@incollection{laengle2025levelsets,
+  author = {Laengle, Sigifredo and Laengle-Aliaga, Tomás},
+  title = {Computing the Viability Kernel Using Level Sets},
+  booktitle = {Operations Research Proceedings 2024},
+  publisher = {Springer},
+  pages = {135--140},
+  year = {2025},
+  doi = {10.1007/978-3-031-92575-7_19}
+}
+
+@misc{levine2026admissible,
+  author = {Lévine, Jean and Rumschinski, Philipp and Rußwurm, Franz and Streif, Stefan},
+  title = {Polytopic Inner Approximation of Admissible Sets for Linear Systems},
+  year = {2026},
+  eprint = {2607.29664},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2607.29664}
+}
+```

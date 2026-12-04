@@ -1,5 +1,5 @@
-# viability-algorithms-biblio
-A repository of papers studying viability kernel computation algorithms.
+# Viability kernel algorithms
 
-1. Analysis: [analysis](https://github.com/sigifredolaengle/viability-algorithms-biblio/blob/main/works%20review%20of%20viability%20algorithms%20(bibliography).md)
-2. Listing (.bib): [bibliography](https://github.com/sigifredolaengle/viability-algorithms-biblio/blob/main/works%20review%20of%20viability%20algorithms.md)
+[Comparison table and dimension benchmarks](works%20review%20of%20viability%20algorithms%20%28bibliography%29.md) · [Bibliographical records](works%20review%20of%20viability%20algorithms.md)
+
+The table distinguishes state dimension, time horizon, approximation guarantee and the computational output reported by each study. The December 2026 update checks selected high-dimensional benchmarks against the original papers and retains the historical inventory.
