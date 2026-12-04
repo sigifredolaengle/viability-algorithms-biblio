@@ -1,5 +1,5 @@
 # Viability kernel algorithms
 
-[Comparison table and dimension benchmarks](works%20review%20of%20viability%20algorithms%20%28bibliography%29.md) · [Bibliographical records](works%20review%20of%20viability%20algorithms.md)
+[Comparison of all 39 records and original inventory](works%20review%20of%20viability%20algorithms%20%28bibliography%29.md) · [Download BibTeX](references.bib) · [Bibliographical notes](works%20review%20of%20viability%20algorithms.md)
 
-The table distinguishes state dimension, time horizon, approximation guarantee and the computational output reported by each study. The December 2026 update checks selected high-dimensional benchmarks against the original papers and retains the historical inventory.
+The comparison records the target set and time horizon, demonstrated state dimensions, available implementations and licenses, accuracy guarantees, pseudocode and citations between studies. BibTeX keys follow the historical inventory numbers. For example, use `vk22` for Maidens et al. (2013). The optional `file` fields refer to existing local PDFs relative to the corresponding library directory.

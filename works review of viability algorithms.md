@@ -1,5 +1,7 @@
 ## bibliography
 
+[Download the complete, importable BibTeX bibliography (39 records)](references.bib). The keys match the inventory numbers in the comparison. Local attachments use filenames or relative paths where a matching PDF was checked. The records below preserve the original bibliographic notes.
+
 @article{https://doi.org/10.1002/asjc.3104, year = {2023}, keywords = {bounded disturbance,inner approximation,one-step set,robust viability kernel,switched systems}, title = {{On the computation of the robust viability kernel for switched systems}}, author = {Zhao, Na and Gao, Yan and Lv, Jianfeng and Tang, Jun}, journal = {Asian Journal of Control}, issn = {1561-8625}, doi = {10.1002/asjc.3104}, url = {https://onlinelibrary.wiley.com/doi/abs/10.1002/asjc.3104}, abstract = {{Abstract This paper presents an algorithm of computing the robust viability kernel for discrete-time switched systems with arbitrary switching rule and bounded disturbance based on the robust one-step set and Pontryagin difference. The algorithm can be implemented by performing the relevant set computations using polyhedral algebra and computational geometry software when switched systems are linear. In addition, we propose a method of computing inner approximation of the robust viability kernel for switched systems based on the set theory. The convergence of the iterative algorithm is proved using a null controllable set. Finally, two examples are provided to show the effectiveness of the proposed method.}}, number = {n/a}, volume = {n/a}, language = {English}, local-url = {file://localhost/Users/sigifredo/Documents/Papers%20Library/Zhao-On%20the%20computation%20of%20the%20robust%20viability%20kernel%20for%20switched%20systems-2023-Asian%20Journal%20of%20Control.pdf} }
 
 @article{YOUSEFI201913, year = {2019}, keywords = {Constraints,Model invariance,Safety-preserving control,Viability kernel}, title = {{Model-invariant viability kernel approximation}}, author = {Yousefi, Mahdi and Heusden, Klaske van and Mitchell, Ian M. and Dumont, Guy A.}, journal = {Systems \& Control Letters}, issn = {0167-6911}, doi = {10.1016/j.sysconle.2019.03.010}, url = {https://www.sciencedirect.com/science/article/pii/S0167691119300398}, abstract = {{Discussion of safety preserving control in the presence of uncertainty has mostly focused on stochastic and additive uncertainty. Multiplicative uncertainty can be represented as additive uncertainty, however, this may lead to very conservative solutions. We recently introduced a model-invariant safety-preserving control scheme for multiplicative uncertainty with multi-model description in linear time-invariant systems. This scheme relies on an approximation of the model-invariant viability kernel, which is a set of initial states for which there exists a control input that keeps the states of an uncertain system within a set of viability constraints. In previous work, we showed that the model-invariant viability kernel is the intersection of the viability kernels of all members of a model set representing model-uncertainty. Calculating this intersection is computationally expensive if the number of members in the set is large. In this paper, we propose an efficient approach to under-approximate the model-invariant viability kernel without the need to calculate the viability kernel of all individual set members. This extends the practical applicability of our previous work to multi-model uncertainty descriptions with a large or infinite number of models as well as models with continuous uncertainty.}}, pages = {13--18}, volume = {127}, language = {English}, local-url = {file://localhost/Users/sigifredo/Documents/Papers%20Library/Yousefi-Model-invariant%20viability%20kernel%20approximation-2019-Systems%20&%20Control%20Letters.pdf} } 
@@ -103,5 +105,32 @@
   eprint = {2607.29664},
   archivePrefix = {arXiv},
   url = {https://arxiv.org/abs/2607.29664}
+}
+```
+
+## Records identified from local copies in the December 2026 review
+
+```bibtex
+@article{vk33,
+  author = {Han, Yanli and Gao, Yan},
+  title = {{The calculation of discriminating kernel based on viability kernel and reachability}},
+  year = {2017},
+  journal = {Advances in Difference Equations},
+  volume = {2017},
+  number = {1},
+  pages = {370},
+  doi = {10.1186/s13662-017-1429-2},
+  url = {https://doi.org/10.1186/s13662-017-1429-2},
+  file = {Han-Gao, 2017.pdf}
+}
+
+@misc{vk30,
+  author = {Saint-Pierre, Patrick},
+  title = {{Approximation of the Viability Kernel}},
+  year = {1990},
+  howpublished = {CEREMADE, Université Paris-Dauphine},
+  month = {October},
+  note = {Manuscript dated 26 October 1990. A journal article with the same title appeared in 1994.},
+  file = {Saint-Pierre, 1990/Saint-Pierre, 1990.pdf}
 }
 ```
